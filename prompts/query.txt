@@ -1,0 +1,5 @@
+Explain features of School Canva in simple terms.
+Provide step-by-step instructions for creating content.
+Give tips for designing visually engaging lessons.
+Suggest examples, templates, or exercises that beginners can try.
+Explain the OpenAI API in Python like I’m a beginner.

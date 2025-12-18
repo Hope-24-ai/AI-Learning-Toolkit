@@ -1,0 +1,61 @@
+# OpenAI API Beginner Example
+
+This is a beginner-friendly toolkit demonstrating how to use the **OpenAI API in Python**. 
+It includes setup instructions, a minimal working example, AI prompts used for learning, and tips for beginners.
+
+## Table of Contents
+- [Overview](#overview)
+- [Setup Instructions](#setup-instructions)
+- [Minimal Working Example](#minimal-working-example)
+- [AI Prompts and Learning Reflections](#ai-prompts-and-learning-reflections)
+- [Common Errors and Fixes](#common-errors-and-fixes)
+- [Reference Resources](#reference-resources)
+- [Running the Project](#running-the-project)
+
+---
+
+## Overview
+
+The OpenAI API allows developers to integrate powerful AI features, such as text generation, summarization, and question answering, into Python applications. 
+This project demonstrates a **beginner-friendly approach** to learning the API through simple prompts and runnable code.
+
+---
+
+## Setup Instructions
+
+1. Install Python 3.8+ from [Python.org](https://www.python.org/downloads/).
+2. Install the OpenAI library:
+   ```bash
+   pip install openai
+Create an OpenAI account: https://platform.openai.com/
+
+Generate an API key and keep it secret.
+
+Set the API key as an environment variable:
+
+Linux/macOS:
+
+export OPENAI_API_KEY="your_api_key_here"
+
+
+Windows (PowerShell):
+
+setx OPENAI_API_KEY "your_api_key_here"
+
+Minimal Working Example
+
+Create a file hello_openai.py with the following code:
+
+from openai import OpenAI
+
+# Initialize OpenAI client
+client = OpenAI()
+
+# Make a simple API call
+response = client.responses.create(
+    model="gpt-4.1-mini",
+    input="Hello, AI! Please respond in a friendly way."
+)
+
+# Print the AI's response
+print(response.output_text)
